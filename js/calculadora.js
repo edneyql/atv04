@@ -33,7 +33,7 @@ document.getElementById('form-calc').addEventListener('submit', (e)=>{
   }
 
   const texto = `${n1} ${op} ${n2} = ${r}`;
-  //document.getElementById('res').value = r;
+  document.getElementById('res').value = r;
   showCalc(`<div class="success"><strong>Resultado:</strong> ${texto}</div>`);
 });
 
