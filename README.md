@@ -1,6 +1,6 @@
 # Atividade 04 – JavaScript
 
-- **Site (GitHub Pages):** [https://edneyql.github.io/atv03/](https://edneyql.github.io/atv04/index.html)
+- **Site (GitHub Pages):** [https://edneyql.github.io/atv04/index.html](https://edneyql.github.io/atv04/index.html)
 
 ## O que tem:
 1) Calculadora de operações básicas
